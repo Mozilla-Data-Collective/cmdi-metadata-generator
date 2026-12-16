@@ -160,7 +160,7 @@ def fill_template(dataset_info):
 	dataset_record = dataset_record.replace('{Name0}', escape(dataset_info['name']))
 	dataset_record = dataset_record.replace('{Title0}', escape(dataset_info['name']))
 	#dataset_record = dataset_record.replace('{License0}', dataset_info['license'])
-	dataset_record = dataset_record.replace('{ResourceClass0}', 'resourceBundle')
+	dataset_record = dataset_record.replace('{ResourceClass0}', 'dataset')
 	dataset_record = dataset_record.replace('{Description0}', escape(dataset_info['longDescription']).strip())
 	organisation_name = dataset_info['organization']['name']
 	if organisation_name == None:
